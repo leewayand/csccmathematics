@@ -15,7 +15,7 @@ sudden breaks
 
 Continuity is one of the characteristics, features, or properties of functions listed in our official analysis list.
 
-The definition of continuity requires more experience with limits than we have so far. However, we can begin to get a feel for continuity by first examining functions that are not continuous.
+The definition of continuity requires more experience with limits than we have so far. However, we can begin to get a feel for continuity by first examining graphs of functions that are not continuous.
 
 We have several types of discontinuities, and they all have a similar graphical pattern - they appear as breaks in the graph.
 
@@ -137,7 +137,7 @@ With this in mind, let's compare the following two graphs.
 \begin{tikzpicture}
     \begin{axis}[name = without,
             	domain=-10:10, ymax=10, xmax=10, ymin=-10, xmin=-10,
-            	axis lines =center, xlabel=$x$, ylabel=$y$,
+            	axis lines =center, xlabel=$x$, ylabel=$y=f(x)$,
                 ytick={-10,-8,-6,-4,-2,2,4,6,8,10},
                 xtick={-10,-8,-6,-4,-2,2,4,6,8,10},
                 yticklabels={$-10$,$-8$,$-6$,$-4$,$-2$,$2$,$4$,$6$,$8$,$10$}, 
@@ -167,7 +167,7 @@ With this in mind, let's compare the following two graphs.
 
      \begin{axis}[
             	at={(without.outer east)}, anchor=outer west, domain=-10:10, ymax=10, xmax=10, ymin=-10, xmin=-10,
-            	axis lines =center, xlabel=$x$, ylabel=$y$,
+            	axis lines =center, xlabel=$t$, ylabel=$z=g(t)$,
                 ytick={-10,-8,-6,-4,-2,2,4,6,8,10},
                 xtick={-10,-8,-6,-4,-2,2,4,6,8,10},
                 yticklabels={$-10$,$-8$,$-6$,$-4$,$-2$,$2$,$4$,$6$,$8$,$10$}, 
@@ -428,7 +428,7 @@ Let $K(m)$ be a function.  The graph of $y= K(m)$ is displayed below.
 \end{tikzpicture}
 \end{image}
 
-$K(m)$ has two discontinuities, which occur at the endpoints of two maximal intervals in the domain.
+$K(m)$ has two discontinuities, which occur at an endpoint of two maximal intervals in the domain.
 
 
 
@@ -455,7 +455,7 @@ Select all of the discontinuities of $K$.
 \end{example}
 
 
-$\blacktriangleright$ We want to say that there are ALWAYS domain numbers on one or both sides of the discontinuity no matter how close you get to the discontinuity. 
+$\blacktriangleright$ For discontinuities and singularities, we want to say that there are ALWAYS domain numbers on one or both sides of the discontinuity no matter how close you get to the discontinuity. 
 
 How are we going to talk about ``no matter how close you get'', algebraically?
 
@@ -509,9 +509,9 @@ We will slowly build this language.
 \begin{idea} \textbf{\textcolor{blue!55!black}{Language}}  
 
 
-\textbf{Not Discontinuous} and \textbf{continuous} do not mean the same thing. 
+\textbf{Not discontinuous} and \textbf{continuous} do not mean the same thing. 
 
-\textbf{Not Discontinuous} at $c$ means there is not a discontinuity at $c$.  There can be different reasons for this. 
+\textbf{Not discontinuous} at $c$ means there is not a discontinuity at $c$.  There can be different reasons for this. 
 
 If $c$ is not in the domain of the function, then $c$ is automatically not a discontiuity.  
 \begin{itemize}
@@ -998,7 +998,7 @@ Continuity only refers to domain numbers.
 
 A function can be continuous if it has singularities, because a singularity is not in the domain.
 
-A function is certainly not continuous at a singularity, because the number is not in the domain. But it is not a discontinuity, which are the only places where a function could fail to be continuous.
+A function is certainly not continuous at a singularity, because the number is not in the domain. But the singularity is not a discontinuity, because it is not in the domain.
 
 
 

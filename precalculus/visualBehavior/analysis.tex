@@ -15,7 +15,7 @@ rigor
 
 
 
-The goal of Precalculus is learning how to analyze functions.  We started with a foundation of the Core Functions and are now working our way up to Elementary Functions and then functions built from them. 
+The goal of Precalculus is learning how to analyze functions.  We started our story with a foundation of the Core Functions and are now working our way up to Elementary Functions and then functions built from them. 
 
 What does it mean to \textbf{\textcolor{blue!55!black}{analyze}} a function? 
 
@@ -60,7 +60,7 @@ We have a standard list of function characteristics, features, and aspects that 
 For us, just starting out, the domain is a set of all real numbers that have been paired with a function value (another real number). 
 
 
-The domain might be stated as part of the function definition. The domain might be the natural domain implied by a formula.  The domain might be the collection of first coordinates from points on a graph.  The domain might be restricted by situational constraints. Your reasoning explains how you decided. 
+The domain might be stated as part of the function definition. The domain might be the natural domain implied by a formula.  The domain might be the collection of first coordinates from points on a graph.  The domain might be restricted by situational constraints. The domain might be induced or force by other connected functions. Your reasoning explains how you decided. 
 
 
 Domains are usually described with interval notation.
@@ -80,6 +80,8 @@ Domains are usually described with interval notation.
 \begin{explanation}  \textbf{\textcolor{red!75!green}{Zeros}} 
 
 Function zeros are domain numbers where the function value is $0$.
+
+These are important, because the properties of real numbers change dramatically at $0$.
 
 \end{explanation}
 
@@ -112,7 +114,7 @@ Discontinuities are domain numbers around which the function is behaving ``weird
 
 
 
-Singularities are non-domain numbers around which the function is behaving ``wierd''.   
+Singularities are non-domain numbers around which the function is behaving ``weird''.   
 
 
 We will need to invent some language to describe this ``weird'' behavior.  Our language is be called \textbf{limits}.
@@ -411,7 +413,7 @@ $N$ is continuous on the intervals
 \]
 
 
-\textbf{End-Behavior:}  $N$ becomes unbounded positively as the domain becomes unbounded negatively.  The domain does not become unbounded to the right, so there is only left end-behavior.
+\textbf{End-Behavior:}  The arrows tell us that $N$ becomes unbounded positively as the domain becomes unbounded negatively.  The domain does not become unbounded to the right, so there is only left end-behavior.
 
 \textbf{Behavior:}  
 
@@ -499,7 +501,10 @@ In the analysis above we might say...
 
 
 
-\begin{warning}  \textbf{\textcolor{red!70!black}{Algebraic vs. Graphical Reasoning}}
+\subsection*{Algebraic vs. Graphical Reasoning}
+
+
+
 
 
 We want precise analysis.  We want to be exact. 
@@ -508,11 +513,11 @@ We want precise analysis.  We want to be exact.
 The only way to do this is by using algebra.  Graphs are inherently inaccurate and there is nothing we can do about this. 
 
 
-Our goal is rigorous algebraic reasing. 
+Our goal is rigorous algebraic reasoning. 
 
 
 
-However, we are just starting out.  We don't have all our algebraic tools yet.  That is what this course is introducing.  So, sometimes we must provide graphical reasoning.  It will be approximate rather than precise.  We'll just have to understand this.  When we can be precise with algebra, then that is what we want. 
+However, we are just starting out.  We don't have all of our algebraic tools yet.  That is what this course is introducing.  So, sometimes we have to provide graphical reasoning.  It will be approximate rather than precise.  We'll just have to understand this.  When we can be precise with algebra, then that is what we want. 
 
 
 We want precise analysis, which comes through logical reasoning and algebraic calculations, when we can get it. 
@@ -523,7 +528,123 @@ We want to explain how we know we are exactly correct, but will settle for graph
 Our analysis will slowly shift from graphical to algebraic.
 
 
-\end{warning}
+To this end, we need to sort out our vocabulary.
+
+
+\textbf{\textcolor{red!75!green}{Function Words}}
+
+We are describing functions characteristics. These are the words we use for functions.
+
+
+\[
+\begin{array}{ll}
+\text{domain}  & \text{local maximum}  \\
+\text{zeros}  & \text{local minimum} \\
+\text{continuity}    &  \text{range} \\
+\text{discontinuity}  & \text{value} \\
+\text{singularity}   & \text{image} \\
+\text{end-behavior} & \text{preimage} \\
+\text{behavior} & \text{range partner} \\
+\text{increasing} & \text{onto} \\
+\text{decreasing} &  \text{one-to-one} \\
+\text{global maximum} &  \text{well-defined} \\
+\text{global minimum} &  \text{one-to-one} 
+
+\end{array}
+\]
+
+
+
+
+
+
+
+
+
+
+
+
+
+\textbf{\textcolor{red!75!green}{Graph Words}}
+
+We are describing functions characteristics. We use graphs to visually describe these characteristics.  We decipher the visual information from the graph and make conclusions about the function.
+
+When talking about a graph, we use these words.
+
+
+\[
+\begin{array}{ll}
+\text{point}  & \text{coordinate}  \\
+\text{uphill}  & \text{axis} \\
+\text{downhill}    &  \text{intercept} \\
+\text{slope}  & \text{vertical asymptote} \\
+\text{singularity}   & \text{horizontal asymptote} \\
+\text{break} & \text{jump} \\
+\text{hole} & \text{arrow} \\
+\text{highest} & \text{lowest} \\
+\text{hill} &  \text{valley} \\ 
+\text{solid} &  \text{hollow} \\
+\text{distance} &  \text{above}  \\
+\text{below} &  \text{vertex} 
+\end{array}
+\]
+
+
+
+For instance, functions don't have asymptotes. Their grahps do.  We use asymptotes to visually encode information about a function's discontinuities and singularities or end-behavior.
+
+
+When analyzing a function, we are trying to get away from these words.
+
+
+
+When analyzing a function, we want to use algebraic words.
+
+
+
+
+
+
+
+
+
+
+
+
+\textbf{\textcolor{red!75!green}{Algebraic Words}}
+
+We are describing functions characteristics. We use formulas and equations to algebraically encode information about a function. We then use our algebraic knowledge to decipher function information.
+
+
+When analyzing a function, we want to use function words and algebra words.
+
+
+\[
+\begin{array}{ll}
+\text{formula}  & \text{equation}  \\
+\text{coefficient}  & \text{leading coefficient} \\
+\text{term}    &  \text{leading term} \\
+\text{numerator}  & \text{denominator} \\
+\text{base}   & \text{fraction bar} \\
+\text{exponent} & \text{inside} \\
+\text{log} & \text{outside} \\
+\text{variable} & \text{constant term} \\
+\text{root} &  \text{constant multiple]} \\ 
+\text{radical} &  \text{absolute value bars} \\
+\text{parentheses} &  \text{sum}  \\
+\text{difference} &  \text{product}  \\
+\text{quotient} &  \text{fraction bar} \\
+\text{subscript} &  \text{superscript} \\
+\text{expession} &  \text{index} \\
+\text{solution} &  \text{notation} 
+\end{array}
+\]
+
+
+
+Our goal is algebraic reasoning function analysis.
+
+Our algebra is not strong enough to do this all of the time.
 
 
 

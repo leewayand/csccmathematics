@@ -165,13 +165,13 @@ The graph appears to have two intercepts, which means the function $g$ has two z
 
 
 
-\textbf{Note:} The $y$-intercept has nothing to do with function zeros.
+
 
 
 \end{example}
 
 
-
+\textbf{Warning:} The $y$-intercept has nothing to do with function zeros.
 
 
 
@@ -477,9 +477,9 @@ Here is a complete graph of $K(v)$.
 
 In this graph, $y=2$ is a horizontal asymptote, which means the graph will slowly approach the asymptote and stay near it.
 
-This tells that eventually the values of $K$ approach $2$ and stay near $2$.
+This tells us that eventually the values of $K$ approach $2$ and stay near $2$.
 
-This tells that eventually the values of $K$ will be away from $0$.
+This tells us that eventually the values of $K$ will be away from $0$.
 
 The graph seems to suggest that after $15$, the values of $K$ are no longer near $0$.
 
@@ -556,6 +556,7 @@ Some core functions have zeros and others do not.
 \begin{example} Constant Functions
 
 
+Graphs of $f(x)=2$, $g(x)=0$, and $h(x)=-4$.
 
 \begin{image}
 \begin{tikzpicture}
@@ -603,7 +604,7 @@ Core constant functions do not have zeros, unless it is the Zero function.  Then
 
 \begin{example} Power Functions
 
-
+Graphs of $f(x)=x^2$ and $g(x)=x^3$.
 
 \begin{image}
 \begin{tikzpicture}
@@ -651,6 +652,7 @@ If the power is negative, then core power functions do not have zeros.
 \begin{example} Root Functions
 
 
+Graphs of $f(x)=\sqrt{x}$ and $h(x)=\sqrt[3]{x}$.
 
 \begin{image}
 \begin{tikzpicture}
@@ -701,6 +703,7 @@ Core root (radical) functions have only $0$ as a zero.
 \begin{example} Exponential Functions
 
 
+Graphs of $f(x)=e^x$ and $g(x)=e^{-x}$.
 
 \begin{image}
 \begin{tikzpicture}
@@ -718,12 +721,13 @@ Core root (radical) functions have only $0$ as a zero.
                     ]
 
         
-     \addplot [draw=penColor, very thick, smooth, samples=200,domain=(-9:3), <->] {2^x};
+      \addplot [line width=0.5, gray, dashed,samples=100,domain=(-10:10)] ({x},{0});
+      \addplot [draw=penColor, very thick, smooth, samples=200,domain=(-9:3), <->] {2^x};
      \addplot [draw=penColor2, very thick, smooth, samples=200,domain=(-3:9), <->] {(0.5)^x};
      %\addplot[color=penColor,only marks,mark=*] coordinates{(0,0)}; 
 
 
-     \addplot [line width=0.5, gray, dashed,samples=100,domain=(-9:9)] ({x},{0});
+    
 
 
     \end{axis}
@@ -750,6 +754,7 @@ Core exponential functions do not have zeros.
 \begin{example} Logarithmic Functions
 
 
+Graphs of $f(x)=\log_2(x)$ and $g(x)=\log_{\tfrac{1}{2}}(x)$.
 
 \begin{image}
 \begin{tikzpicture} 
@@ -868,6 +873,7 @@ The zeros of $\cos(\theta)$ are $\{  \frac{\pi}{2} + k\pi \, | \, k \in \mathbb{
 \begin{example} Absolute Value 
 
 
+Graph of $f(x)=|x|$.
 
 \begin{image}
 \begin{tikzpicture} 
