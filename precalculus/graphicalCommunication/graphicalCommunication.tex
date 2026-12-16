@@ -178,7 +178,72 @@ Here, the arrow tells the reader that the curve continues its current linear pat
 \subsection*{Asymptotes}
 
 
-Arrows at the ends of curves signal that the curve continues with its current pattern. However, this may not be enough.  Many functions have curves that continue moving down and to the right, however, their movement has a boundary. We use dashed lines to indicate that a curve is approaching this line pattern.
+
+Arrows at the ends of curves signal that the curve continues with its current pattern. However, this may not not be enough.  Many functions have curves that continue moving down and to the right, however, their movement has a boundary. The function is bounded. We use dashed lines to indicate that a curve is approaching this line pattern.
+
+
+
+\begin{image}
+\begin{tikzpicture}
+    \begin{axis}[name = without,
+                domain=-5:5, ymax=5, xmax=5, ymin=-5, xmin=-5,
+                axis lines =center, xlabel=$x$, ylabel=$y=f(x)$,
+                every axis y label/.style={at=(current axis.above origin),anchor=south},
+                every axis x label/.style={at=(current axis.right of origin),anchor=west},
+                axis on top,
+                ]
+
+        \addplot [draw=penColor, very thick, smooth, domain=(-3:8)] {2^(-x)+2};
+         \addplot [line width=0.5, gray, dashed,samples=100,domain=(-9:9)] ({x},{2});
+
+    \end{axis}
+
+
+
+
+
+     \begin{axis}[
+                at={(without.outer east)}, anchor=outer west, domain=-5:5, ymax=5, xmax=5, ymin=-5, xmin=-5,
+                axis lines =center, xlabel=$t$, ylabel=$z=g(t)$,
+                every axis y label/.style={at=(current axis.above origin),anchor=south},
+                every axis x label/.style={at=(current axis.right of origin),anchor=west},
+                axis on top,
+                ]
+
+        \addplot [draw=penColor, very thick, smooth, domain=(-3:8)] {2^(-x)+2}; 
+
+    \end{axis}
+
+
+
+\end{tikzpicture}
+\end{image}
+
+
+
+The function $f(x)$ is bounded below by $2$.  The dashed asymptote tells us this.
+
+\[
+\lim\limits_{x\to\infty} f(x) = 2
+\]
+
+
+
+The function $g(t)$ is unbounded. The absence of an asympttoe tells us this. 
+
+\[
+\lim\limits_{t\to\infty} g(t) = -\infty
+\]
+
+
+
+We use horizontal and vertical asymptotes to tell the reader about the behavior of the function.
+
+We don't use them to also tell the read about the behavior of the function.
+
+
+
+
 
 
 \begin{image}
@@ -516,7 +581,7 @@ We are humans communicating with other humans, which is why we take care to crea
 
 
 
-
+A Desmos graph:
 \begin{image}
 \includegraphics{pics/graph_symbols.png}
 \end{image}
