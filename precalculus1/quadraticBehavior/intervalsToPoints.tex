@@ -227,14 +227,14 @@ We are inventing a graphical intepretation and using that to help us think about
 
 
 
+
 \subsection*{Tangent Lines}
 
-Suppose $f$ is a function.  The graph of $f$ is the collection of points whose coordinates are pairs in $f$.  That is, their coordinates look like $(d, f(d))$.
+Suppose $F$ is a function.  The graph of $F$ is the collection of points whose coordinates are pairs in $F$.  That is, their coordinates look like $(d, F(d))$.
 
-Suppose $a$ and $b$ are two distinct domain numbers of $f$.  Then the line through $(a, f(a))$ and $(b, f(b))$ is called a secant line.  The slope of this secant line equals the rate of change of $f$ over the interval $[a, b]$.
+Suppose $A$ and $B$ are two distinct domain numbers of $F$.  Then the line through $(A, F(A))$ and $(B, F(B))$ is called a secant line.  The slope of this secant line equals the rate of change of $F$ over the interval $[A, B]$.
 
 Tangent lines are degenerate secants. Secant lines need two points on the graph of a function.  A tangent line is a secant line where the two points are the same point. Tangent lines are secant lines created from an interval of length $0$.  But tangent lines are still lines.  They still have a slope.
-
 
 
 \begin{conclusion} \textbf{\textcolor{green!25!black}{Instantaneous}}
@@ -243,17 +243,20 @@ If the slope of a secant line corresponds to the function's rate of change over 
 
 \end{conclusion}
 
-We are calling this slope of the tangent line the \textbf{\textcolor{purple!85!blue}{instantaneous rate of change}} of the function at the domain number corresponding to the tangent point.
+
+We are calling this slope of the tangent line the \textbf{\textcolor{purple!85!blue}{instantaneous rate of change}} at the domain number corresponding to the tangent point.
 
 
 
 
-\begin{definition} \textbf{\textcolor{green!50!black}{Instantaneous Rate of Change}}  
+\begin{definition} \textbf{\textcolor{green!50!black}{Instantaneous Rate of Change at a Domain Number}}  
 
 
-Let $f$ be a function. Let $a$ be a number in the domain of $f$.
+Let $F$ be a function. Let $A$ be a number in the domain of $F$.
 
-If the graph of $y = f(x)$ has a non-vertical tangent line at the point $(a, f(a))$, then the slope of this tangent line is the \textbf{instantaneous rate of change} of $f$ \textbf{at} a.
+If the graph of $y = F(x)$ has a non-vertical tangent line at the point $(A, F(A))$, then the slope of this tangent line is the \textbf{instantaneous rate of change} of $F$ \textbf{at} A.
+
+
 
 
 \end{definition}
@@ -422,7 +425,7 @@ For this to happen, we must have $-m \, x = - 2 \, x_0 \, x$ or \textbf{$m = 2 \
 
 \[  m = 2 \, x_0  \]
 
-For this to happen, we must have $-m \, x = - 2 \, x_0 \, x$ or \textbf{$m = 2 \, x_0$}. 
+
 
 \end{explanation}
 
@@ -451,7 +454,7 @@ This is for any point on this parabola.
 
 What about other parabolas, besides the basic core parabola? 
 
-All parabolas can be obtained from the basic parabola by stretching and shifting. 
+All parabolas can be obtained from the basic core parabola by stretching and shifting. 
 
 
 
@@ -608,28 +611,29 @@ This for any point on the parabola.
 
 
 
+
 \subsection*{Shifting}
 
 
 
 
-Beginning with $Q(x) = a \, x^2$ and its parabola $y = a \, x^2$, we can shift horizontally and vertically. 
+Beginning with $Q(x) = A \, x^2$ and its parabola $y = A \, x^2$, we can shift horizontally and vertically. 
 
 
 
 
 
-Shifting keeps the shape of the parabola, $y = a \, x^2$, intact. 
+Shifting keeps the shape of the parabola, $y = A \, x^2$, intact. 
 
 
-The new shifted parabola has an equation of the form $y = a \, (x - h)^2 + k$.
+The new shifted parabola has an equation of the form $y = A \, (x - H)^2 + K$.
 
-These are graphs of quadratic functions of the form $Q_{new}(x) = a \, (x - h)^2 + k$. 
+These are graphs of quadratic functions of the form $Q_{new}(x) = A \, (x - H)^2 + K$. 
 
 
-If we pick any point, $(x_0, y_0)$, on this parabola, then the slope of the tangent line is the same as the slope of the tangent line for $y = a \, x^2$ at the point $(x_0 - h, y_0 - k)$, because the actual shape of the parabola is not changed by shifting.  
+If we pick any point, $(x_0, y_0)$, on this parabola, then the slope of the tangent line is the same as the slope of the tangent line for $y = A \, x^2$ at the point $(x_0 - H, y_0 - K)$, because the actual shape of the parabola is not changed by shifting.  
 
-From above, we know this slope will be \textbf{$2 \, a \, (x_0 - h)$}.
+From above, we know this slope is \textbf{$2 \, A \, (x_0 - H)$}.
 
 
 
@@ -639,7 +643,7 @@ From above, we know this slope will be \textbf{$2 \, a \, (x_0 - h)$}.
 \begin{conclusion} \textbf{\textcolor{green!25!black}{Slope of a Tangent Line}} 
 
 
-The graph of $y = a \, (x - h)^2 + k$ is a parabola.
+The graph of $y = A \, (x - H)^2 + K$ is a parabola.
 
 Let $(x_0, y_0)$ be any point on this parabola.
 
@@ -647,13 +651,13 @@ Then the slope of the tangent line to the parabola at $(x_0, y_0)$ is given by
 
 
 
-\[ \text{slope } \, = \, 2 \, a \, (x_0 - h)  \]
+\[ \text{slope } \, = \, 2 \, A \, (x_0 - H)  \]
 
 
 \end{conclusion}
 
 
-\textbf{Note:} Every parabola can be described by an equation of the form $y = a \, (x - h)^2 + k$. 
+\textbf{Note:} For functions, every parabola can be described by an equation of the form $y = A \, (x - H)^2 + K$. 
 
 Our slope of tangent line idea can be applied to every parabola. 
 
@@ -675,7 +679,7 @@ We have covered every parabola.
 \begin{theorem} \textbf{\textcolor{-red!75!green}{Slope of a Tangent Line (Parabola)}} 
 
 
-The graph of $y = a (x - h)^2 + k$ is a parabola.
+The graph of $y = A (x - H)^2 + K$ is a parabola.
 
 Let $(x_0, y_0)$ be any point on this parabola.
 
@@ -683,7 +687,7 @@ Then the slope of the tangent line to the parabola at $(x_0, y_0)$ is given by
 
 
 
-\[ 2 \, a \, (x_0 - h) \]
+\[ 2 \, A \, (x_0 - h) \]
 
 
 \end{theorem}
@@ -699,11 +703,7 @@ Then the slope of the tangent line to the parabola at $(x_0, y_0)$ is given by
 
 
 
-\textbf{Note:} If we look at the vertex of the parabola $(x_0, y_0) = (h, k)$, then $2 a (x_0 - h) = 2 a (h - h) = 0$ and the slope of the tangent line is $0$, just like we had reasoned before. 
-
-
-
-
+\textbf{Note:} If we look at the vertex of the parabola $(x_0, y_0) = (H, K)$, then $2 A (x_0 - H) = 2 A (H - H) = 0$ and the slope of the tangent line is $0$, just like we had reasoned before. 
 
 
 
@@ -713,7 +713,7 @@ Then the slope of the tangent line to the parabola at $(x_0, y_0)$ is given by
 
 \section*{iRoC}
 
-Let $Q(x) = a (x - h)^2 + k$ be any quadratic function.
+Let $Q(x) = A (x - H)^2 + K$ be any quadratic function.
 
 Every point, $(x_0, y_0)$, on the graph of $y = Q(x)$ has a tangent line.
 
@@ -727,15 +727,15 @@ Each tangent line has a slope, which we are calling the instantaneous rate of ch
 \begin{definition} \textbf{\textcolor{green!50!black}{iRoC}}  
 
 
-Given a quadratic function, $Q(x) = a (x - h)^2 + k$, we define \textbf{the instantaneous rate of change of Q} to be the slope of the tangent line on the graph of $y = Q(x)$ at the point $(x, y)$.
+Given a quadratic function, $Q(x) = A (x - H)^2 + K$, we define \textbf{the instantaneous rate of change of Q} to be the slope of the tangent line on the graph of $y = Q(x)$ at the point $(x, y)$.
 
 
-The function $iRoC_Q(x)$ is defined to equal the slope of the tangent line at the point $(x, y)$ on the graph of $Q$.
+The function $iRoC_Q(x)$ is defined to equal the slope of the tangent line at the point $(x, y)$.
 
 
 $iRoC_Q(x)$ is a linear function given by 
 
-\[  iRoC_Q(x) = 2 a (x-h) \]
+\[  iRoC_Q(x) = 2 A (x-H) \]
 
 \end{definition}
 
@@ -746,9 +746,24 @@ We now have a function, with a formula, for measuring the instantaneous rate of 
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 \begin{fact} \textbf{\textcolor{red!75!green!50}{Vertex Form}} 
 
-The instantaneous rate of change of the quadratic function, $Q(x) = a \, (x - h)^2 + k$, \\ is the linear function, $iRoC_Q(x) = 2 \, a \, (x-h)$. }
+The instantaneous rate of change of the quadratic function, $Q(x) = A \, (x - H)^2 + K$, \\ is the linear function, $iRoC_Q(x) = 2 \, A \, (x-H)$. }
 
 
 \end{fact}
@@ -758,13 +773,13 @@ The instantaneous rate of change of the quadratic function, $Q(x) = a \, (x - h)
 
 
 
-If we remember that the connection between the standard form and the vertex form gives $h = -\frac{b}{2a}$, then we can get the $iRoC_Q(x)$ for the standard form.
+If we remember that the connection between the standard form and the vertex form gives $H = -\frac{B}{2A}$, then we can get the $iRoC_Q(x)$ for the standard form.
 
 
 
 
 \[
-iRoC_Q(x) = 2 \, a \, (x-h) = 2 \, a \, \left(x - \frac{-b}{2a} \right) = 2 \, a x + b
+iRoC_Q(x) = 2 \, A \, (x-H) = 2 \, A \, \left(x - \frac{-B}{2A} \right) = 2 \, A x + B
 \]
 
 
@@ -773,10 +788,10 @@ iRoC_Q(x) = 2 \, a \, (x-h) = 2 \, a \, \left(x - \frac{-b}{2a} \right) = 2 \, a
 
 \begin{fact} \textbf{\textcolor{red!75!green!50}{Standard Form}} 
 
-Given a quadratic function, $Q(x) = a \, x^2 + b \, x + c$,
+Given a quadratic function, $Q(x) = A \, x^2 + B \, x + C$,
 
 \[
-iRoC_Q(x) = 2a \, x + b
+iRoC_Q(x) = 2A \, x + B
 \]
 
 \end{fact}
@@ -809,21 +824,21 @@ We already know that linear functions have a constant rate of change.
 We are just beginning our investigation of function behavior, so we have given our new function a very descriptive name, \textbf{\textcolor{red!50!green}{Instantaneous Rate of Change}},  \textbf{\textcolor{red!50!green}{$iRoC$}}. 
 
 
-Calculus uses the name \textbf{\textcolor{red!50!green}{Derivative}} and it uses a little prime sign as a superscript for the notation.
+Calculus uses the name \textbf{\textcolor{red!50!green}{Derivative}}, and it uses a little prime sign as a superscript for the notation.
 
 
 
 \[
-iRoC_f(x) = f'(x)
+iRoC_F(x) = F'(x)
 \]
 
 
-People pronounce $f'(x)$ as ``f prime of $x$''.
+People pronounce $F'(x)$ as ``F prime of $x$''.
 
 
 \end{notation}
 
-We will use both names.  This will keep the idea fresh in our heads and also give us experience with Calculus notation.
+We will use both names.  This will keep the idea fresh in our heads and  give us experience with Calculus notation.
 
 
 
@@ -840,14 +855,19 @@ For this reason, Calculus introduces more notation that is very explicit on this
 
 
 \[
-iRoC_f(x) = f'(x) = \frac{df}{dx}
+iRoC_F(x) = F'(x) = \frac{dF}{dx}
 \]
 
 
-People pronounce $\frac{df}{dx}$ as ``dfdx''.  They just say the letters.
+People pronounce $\frac{dF}{dx}$ as ``dFdx''.  They just say the letters.
 
 
 \end{notation}
+
+
+
+
+
 
 
 

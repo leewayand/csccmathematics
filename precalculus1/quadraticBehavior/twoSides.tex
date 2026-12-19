@@ -35,7 +35,7 @@ This is a graphical concept and we are hesitant to use graphs for analysis, beca
 
 So far, we can translate over for linear and quadratic functions.
 
-For quadratics, we have a formula for the $iRoC$ or $f'$ (the derivative of $f$), which gives the exact slope of each tangent line along the parabola.  But, for a random function, how do you get a tangent line for its graph without knowing the slope ahead of time? 
+For quadratics, we have a formula for the $iRoC_F$ or $F'$ (the derivative of $F$), which gives the exact slope of each tangent line along the parabola.  But, for a random function, how do you get a tangent line for its graph without knowing the slope ahead of time? 
 
 
 To do this, we are returning to our idea of a secant line and sliding it over to a tangent point. 
@@ -207,11 +207,11 @@ Let's see what our two secant lines show us.
 The setup: 
 
 \begin{itemize}
-     \item Let $f(t)$ be a function and $t_0$ a domain number. 
+     \item Let $F(t)$ be a function and $t_0$ a domain number. 
 
      \item $t_0$ is inside an open interval in the domain, $t_0 \in (a, b) \subset Domain$. (Because, we need two sides.) 
 
-     \item The graph point $(t_0 , f(t_0))$ is our tangent point on the graph.
+     \item The graph point $(t_0 , F(t_0))$ is our tangent point on the graph.
 \end{itemize}
 
 
@@ -219,7 +219,7 @@ Our secant lines are special secant lines. Rather than a secant line running thr
 
 
 
-This first situation is the nicest. The points on the graph approach the tangent point $(t_0 , f(t_0))$ and the secant lines (from both sides) approach the same line, which is the tangent line.
+This first situation is the nicest. The points on the graph approach the tangent point $(t_0 , F(t_0))$ and the secant lines (from both sides) approach the same line, which is the tangent line.
 
 
 
@@ -228,7 +228,7 @@ This first situation is the nicest. The points on the graph approach the tangent
 
 
 
-Here is the graph of the function $f(x) = (x - 3)^2 - 4$ and the point $(4, f(4))= (4, -3)$. \\
+Here is the graph of the function $F(x) = (x - 3)^2 - 4$ and the point $(4, F(4))= (4, -3)$. \\
 
 \begin{image}
 \begin{tikzpicture}
@@ -262,7 +262,7 @@ Here is the graph of the function $f(x) = (x - 3)^2 - 4$ and the point $(4, f(4)
 We have a parabola and a point on the parabola. . 
 
 
-\textbf{First}, the graph has no breaks. The points on the graph are approaching the point $(4, -3)$ smoothly on both sides.  There is no break in the curve. $f$ is continuous at $4$.
+\textbf{First}, the graph has no breaks. The points on the graph are approaching the point $(4, -3)$ smoothly on both sides.  There is no break in the curve. $F$ is continuous at $4$.
 
 
 The soon to be tangent point is $(4, -3)$ and a tangent line runs through it are shown together below.
@@ -307,13 +307,13 @@ The soon to be tangent point is $(4, -3)$ and a tangent line runs through it are
 The tangent line does the best job of modeling the curve at the tangent point. If you were to zoom in closely to the point $(4, -3)$, the tangent line and the curve would look the same.
 
 
-As it turns out, we know how to get the slope of lines tangent to a parabola.  Use the derivative of $f$ or $iRoC_f$.   
+As it turns out, we know how to get the slope of lines tangent to a parabola.  Use the derivative of $F$ or $iRoC_F$.   
 
 \[ 
-f'(x)=iRoC_f(x) = 2 (x - 3)
+F'(x)=iRoC_F(x) = 2 (x - 3)
 \] 
 
-In this example, the slope of this tangent line is $f'(4) = 2 (4-3) = 2$ 
+In this example, the slope of this tangent line is $F'(4) = 2 (4-3) = 2$ 
 
 Using the point-slope form of a line, we can get an equation for the tangent line, $y - (-3)=2 (x-4)$. That gives us a tangent line described by the equation $y = 2 (x - 4) - 3$.
 
@@ -430,25 +430,25 @@ Suppose we have a really nice situation.
 
 
 \begin{itemize}
-\item We have a function, $f$, 
+\item We have a function, $F$, 
 \item We have a domain number, $t_0$, 
 \item This domain number is inside an open interval inside the domain.  $t_0 \in (a, b) \subset Domain$. 
-\item The secant lines on both sides of $(t_0, f(t_0))$ are smoothly approaching the same line from both sides.
+\item The secant lines on both sides of $(t_0, F(t_0))$ are smoothly approaching the same line from both sides.
 \end{itemize}
 
-Then, there is a tangent line to the graph of $f$ and the secant lines on both sides are smoothly turning into this tangent line at the tangent point $(t_0, f(t_0))$. 
+Then, there is a tangent line to the graph of $F$ and the secant lines on both sides are smoothly turning into this tangent line at the tangent point $(t_0, F(t_0))$. 
 
-The slope of this tangent line is the value of the \textbf{derivative} of $f$ at $t_0$.
+The slope of this tangent line is the value of the \textbf{derivative} of $F$ at $t_0$.
 
 \[
-iRoC(t_0) =f'(t_0) = \text{slope of tangent line}
+iRoC_F(t_0) =F'(t_0) = \text{slope of tangent line}
 \]
 
 
 \begin{itemize}
   \item If the tangent line doesn't have a slope, then the derivative has no value there. The derivative does not exist at $t_0$.
 
-  \item If the secant lines on both sides are not smoothly agreeing, then there is no tangent line at $(t_0, f(t_0))$ and the derivative does not exist at $t_0$.   
+  \item If the secant lines on both sides are not smoothly agreeing, then there is no tangent line at $(t_0, F(t_0))$ and the derivative does not exist at $t_0$.   
 \end{itemize}
 
 \end{definition}
@@ -513,10 +513,10 @@ Now, let's take a look at kinks in the story.
 \subsection*{Two Sides : Points Agree and Secants Disagree}
 
 
-Suppose our tangent point is $(t_0 , f(t_0))$ and $t_0$ is inside an open interval in the domain, $t_0 \in (a, b) \subset Domain$. 
+Suppose our tangent point is $(t_0 , F(t_0))$ and $t_0$ is inside an open interval in the domain, $t_0 \in (a, b) \subset Domain$. 
 
 
-Suppose the points on the graph approach the point $(t_0 , f(t_0))$, however the secant lines (from both sides) do not approach the same line.
+Suppose the points on the graph approach the point $(t_0 , F(t_0))$, however the secant lines (from both sides) do not approach the same line.
 
 
 
@@ -525,7 +525,7 @@ Suppose the points on the graph approach the point $(t_0 , f(t_0))$, however the
 
 
 
-Here is the graph of the function $f(x) = | x - 3 | - 4$ and the point $(3, f(3))= (3, -4)$. 
+Here is the graph of the function $F(x) = | x - 3 | - 4$ and the point $(3, F(3))= (3, -4)$. 
 
 \begin{image}
 \begin{tikzpicture}
@@ -658,11 +658,11 @@ So, there is no tangent line at the pont $(3,-4)$.
 
 So, there is no slope of a tangent line, since there is no tangent line. 
 
-So, $f$ has no derivative value at $3$.  
+So, $F$ has no derivative value at $3$.  
 
-So, $f'(3)$ does not exist. 
+So, $F'(3)$ does not exist. 
 
-So, $3$ is a number in the domain, but $f'(3)$ does not exist. 
+So, $3$ is a number in the domain, but $F'(3)$ does not exist. 
 
 So, $3$ is a critical number.
 
@@ -701,10 +701,10 @@ More kinks in the story...
 \subsection*{Two Sides : Points Agree and Secants Agree, but No Slope}
 
 
-In this situation, our tangent point is $(t_0 , f(t_0))$ and $t_0$ is inside an open interval in the domain, $t_0 \in (a, b) \subset Domain$. 
+In this situation, our tangent point is $(t_0 , F(t_0))$ and $t_0$ is inside an open interval in the domain, $t_0 \in (a, b) \subset Domain$. 
 
 
-The points on the graph approach the point $(t_0 , f(t_0))$, and the secant lines (from both sides) approach the same line, but it is a vertical line. 
+The points on the graph approach the point $(t_0 , F(t_0))$, and the secant lines (from both sides) approach the same line, but it is a vertical line. 
 
 
 \textbf{For instance,} 
@@ -712,7 +712,7 @@ The points on the graph approach the point $(t_0 , f(t_0))$, and the secant line
 
 
 
-Here is the graph of the function $f(x) = 4 \, \sqrt[3]{x-2}$ and the point $(2, f(2))= (2, 0)$. 
+Here is the graph of the function $F(x) = 4 \, \sqrt[3]{x-2}$ and the point $(2, F(2))= (2, 0)$. 
 
 
 A cube root and a point on the graph. 
@@ -760,7 +760,7 @@ A cube root and a point on the graph.
 
 
 
-\textbf{First}, the points on the graph are approaching the point on both sides.  There is no break in the curve. $f$ is continuous at $3$.
+\textbf{First}, the points on the graph are approaching the point on both sides.  There is no break in the curve. $F$ is continuous at $3$.
 
 
 The hopeful tangent point is $(2, 0)$ 
@@ -901,11 +901,11 @@ Everything is working just fine, however, the tangent line is a vertical line.  
 
 There is no slope of the tangent line. 
 
-So, $f$ has no derivative value at $2$.  
+So, $F$ has no derivative value at $2$.  
 
-So, $f'(2)$ does not exist. 
+So, $F'(2)$ does not exist. 
 
-So, $2$ is a number in the domain, but $f'(2)$ does not exist. 
+So, $2$ is a number in the domain, but $F'(2)$ does not exist. 
 
 So, $2$ is a critical number.
 
@@ -1075,14 +1075,14 @@ As we have seen in our graphs, functions change behavior. If a function changes 
 
 \begin{definition} \textbf{\textcolor{green!50!black}{Critical Number}}
 
-Let $f$ be a function.
-Let $f'$ be the derivative of $f$.
+Let $F$ be a function.
+Let $F'$ be the derivative of $F$.
 
-A real number, $a$, is called a critical number of $f$ if
+A real number, $a$, is called a critical number of $F$ if
 
 \begin{itemize}
-\item $a$ is a domain number of $f$.
-\item $f'(a) = 0$ or $f'(a)$ Does Not Exist
+\item $a$ is a domain number of $F$.
+\item $F'(a) = 0$ or $F'(a)$ Does Not Exist
 \end{itemize}
 
 \end{definition}
