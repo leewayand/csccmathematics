@@ -161,7 +161,7 @@ $\frac{32}{7} \in (4, 6)$.
 \end{explanation}
 
 
-
+The function $V$ has two zeros: $3$ and $\frac{32}{7}$.
 
 
 
@@ -175,11 +175,24 @@ $\frac{32}{7} \in (4, 6)$.
 \subsection*{Continuity} 
 
 
-Linear and quadratic functions are continuous functions. They are continous on restricted domains, which is what we have with piecewise defined functions.  $V(h)$ is continuous on $[-6, -2]$, $(-2, 4]$, and $(4, 6)$.  These correspond to the intervals in the definition of $V(h)$. 
+Linear and quadratic functions are continuous functions. They are continous on restricted domains, which is what we have with piecewise defined functions.  
 
-Therefore, we only need to check the endpoints of the intervals.  Here, those endpoints would be $\{ -6, -2, 4, 6 \}$, individually.
+The function category for each piece of the piecewise defined function will tell us about continuity on that piece, except for the endpoints. The whole piecewise function may not be contiuous where the pieces meet.
 
 
+
+\begin{itemize}
+\item $V(h)$ is continuous on $(-6, -2)$, because $V(h) = -2h-3$ on $(-6, -2)$, which is a linear function and linear functions are continuous.
+
+\item $V(h)$ is continuous on $(-2, 4)$, because $V(h) = -(h+3)(h-3)$ on $(-2, 4)$, which is a quadratic function and quadratic functions are continuous.
+
+\item $V(h)$ is continuous on $(4, 6)$, because $V(h) = \frac{7h}{4} - 8$ on $(4, 6)$, which is a linear function and linear functions are continuous.
+\end{itemize}
+
+Therefore, we only need to check each endpoint of the intervals.  Here, those endpoints are $\{ -6, -2, 4, 6 \}$.
+
+
+We can get an idea for the endpoints from the graph.
 
 \begin{observation} 
 From the graph, we can see that 
@@ -479,7 +492,7 @@ Our algebraic notation to talk about function behavior around discontinuities an
 \subsection*{End-Behavior} 
 
 
-End-behavior describes what the function is doing out in the ``tails'' of the domain.  But, here, the domain of $V$ is bounded.  There are no tails. 
+End-behavior describes what the function is doing out in the ``tails'' of the domain.  But, here, the domain of $V$ is bounded.  The domain of $V$ is $[-6,6)$. There are no tails. 
 
 $V$ has no end-behavior. 
 
@@ -496,9 +509,19 @@ $V$ has no end-behavior.
 
 
 \begin{itemize}
-\item \textbf{$-2h-3$} is a linear function.  Its constant rate of change is $-2$.  This tells us it is a decreasing function.  $V$ is decreasing on $[-6, -2]$.
+\item \textbf{$-2h-3$} is a linear function.  Its constant rate of change is $-2$.  This tells us it is a decreasing function.  The definition of $V$ uses $-2h-3$ on the interval $[-6, -2]$.  $V$ is decreasing on $[-6, -2]$.
 
-\item \textbf{$-(h+3)(h-3)$} is a quadratic on $(-2, 4]$. Here, $iRoC_V(h) = V'(h)= -2h$. The critical number occurs when $iRoC_V(h) = V'(h) = -2h = 0$, which happens when $h=0$. This agrees with the midpoint of the zeros, which are $-3$ and $3$.  Therefore, $0$ is where the function switches behavior.  
+When the piecewise function is defined on an interval that includes its endpoints, then the endpoints are automatically included with the type of function for that piece.
+
+
+
+
+
+\item \textbf{$-(h+3)(h-3)$} is a quadratic on $(-2, 4]$. Here, $4$ is included, but $-2$ is not. We need to check the endpoint $-2$.
+
+
+On the interval $(-2, 4]$, $iRoC_V(h) = V'(h)= -2h$. The critical number occurs when $iRoC_V(h) = V'(h) = -2h = 0$, which happens when $h=0$. This agrees with the midpoint of the zeros, which are $-3$ and $3$.  Therefore, $0$ is where the function switches behavior.  
+
 
 \begin{itemize}
 \item On $(-2, 0)$, $iRoC_V(h) = V'(h) = -2h > 0$, therefore, $V$ is increasing.  
@@ -510,7 +533,32 @@ This agrees with the graph.
 \end{itemize}
 
 
-\textbf{Technically:} We also need to account for the endpoints. $V$ is increasing on $[-2, 4]$, since the dot at $-2$ is lower than the left side of the included parabola. Usually, we are not so fussy.
+\textbf{Technically:} We also need to account for the endpoint $-2$. 
+
+Graphically, the dot at $-2$ is lower than the left side of the included parabola. 
+
+Algebraically, $V(-2) = 1 < V(h)$ for $h \in (-2, 0)$.  We can establich this inequality with a little bit of algebra.
+
+
+\begin{align*}
+1 & \leq -(h+3)(h-3) \\
+1 & \leq -h^2 + 9  \\
+h^2 & \leq 8 
+\end{align*}
+
+\[
+-\sqrt{8} \leq h \leq \sqrt{8}
+\]
+
+and, $-\sqrt{8} \leq -2 \leq \sqrt{8}$
+
+
+$V$ is increasing on $[-2, 4]$. 
+
+
+
+
+
 
 
 \begin{question}
@@ -522,8 +570,12 @@ On the domain interval $(4, 6)$.
 \end{itemize}
 \end{question}
 
-\textbf{Technically:} $V$ is increasing on $[4, 6)$, since the dot at $4$ is lower than the left side of the included line segment.
+\textbf{Technically:} We should account for the endpoints.
 
+
+Graphically, $V$ is increasing on $[4, 6)$, since the dot at $4$ is lower than the included line segment.
+
+Algebraically, $V(4) = -7 < \frac{7h}{4} - 8$ for $h \in (4,6)$.
 
 The intervals where $V$ is monotonic (always increasing or always decreasing) are
 
@@ -557,17 +609,17 @@ The intervals where $V$ is monotonic (always increasing or always decreasing) ar
 We have three pieces to our function and the graph will help our algebra. We'll gather information about the pieces individually and then combine them for $V$.
 
 \begin{itemize}
-  \item \textbf{left piece:} \textbf{$-2h-3$} is a decreasing linear function on $[-6, -2]$.  Its maximum would occur at the left endpoint, which is included.  This maximum value is $-2(-6)-3 = 9$. Its minimum would be at the right endpoint, which is included. Therefore, This minimum is $-2(-2)-3 = 1$. \\
+  \item \textbf{left piece:} \textbf{$-2h-3$} is a decreasing linear function on $[-6, -2]$.  Its maximum would occur at the left endpoint, which is included.  This maximum value is $-2(-6)-3 = 9$. Its minimum would be at the right endpoint, which is included. Therefore, This minimum is $-2(-2)-3 = 1$. 
 
-  Those were maximum and minimum value for the left linear piece.  They may or may not be local or global extreme values of $V$.  We will decide after we examine the three pieces individuallt. \\
+  Those were maximum and minimum value for the left linear piece.  They may or may not be local or global extreme values of $V$.  We will decide after we examine the three pieces individually. 
 
 
  
-  \item \textbf{middle piece:} \textbf{$-(h+3)(h-3)$} is a quadratic on $(-2, 4]$, with a negative leading coefficent.  We have seen that $V$ increases and then decreases.  It switches at the quadratic's critical number, which is $-\frac{b}{2a} = -\frac{0}{-2} = 0 \\$
+  \item \textbf{middle piece:} \textbf{$-(h+3)(h-3)$} is a quadratic on $(-2, 4]$, with a negative leading coefficent.  We have seen that $V$ increases and then decreases.  It switches at the quadratic's critical number, which is $-\frac{b}{2a} = -\frac{0}{-2} = 0$
 
-  We get a maximum value of $V(0) = -(0+3)(0-3) = 9$ for the middle piece.  The candidates for minimum value of the middle piece occur at the endpoints, except only the right endpoint is included.  $-(4-3)(4+3) = -7$ is a minimum value. \\
+  We get a maximum value of $V(0) = -(0+3)(0-3) = 9$ for the middle piece.  The candidates for minimum value of the middle piece occur at the endpoints, except only the right endpoint is included.  $-(4-3)(4+3) = -7$ is a minimum value. 
 
-   Those were maximum and minimum value for the middle quadratic piece.  They may or may not be local or global extreme values of $V$.  We will decide after we examine the three pieces individually. \\
+   Those were maximum and minimum value for the middle quadratic piece.  They may or may not be local or global extreme values of $V$.  We will decide after we examine the three pieces individually. 
 
 
 
@@ -763,18 +815,18 @@ also,
 As the function above illustrates, there are several places where extrema occur for functions.
 
 
-\textbf{\textcolor{red!70!darkgray}{$\blacktriangleright$}} Horizontal Tangent Lines 
+\textbf{\textcolor{red!70!black}{$\blacktriangleright$}} Horizontal Tangent Lines 
 
 A highest or lowest point on a graph can occur where a tangent line is horizontal, or has a $0$ slope.  These would correspond to tops of hills and bottoms of valleys in the graph. The corresponding domain number is a critical number. 
 
 
 
 
-\textbf{\textcolor{red!70!darkgray}{$\blacktriangleright$}} Endpoints 
+\textbf{\textcolor{red!70!black}{$\blacktriangleright$}} Endpoints 
 
 Extreme values can happen at the endpoints of domain intervals. If the endpoint does not have two sides in the domain, then it is automatically a critical number.  If it does have two sides in the domain, then further investigation is required. 
 
-\textbf{\textcolor{red!70!darkgray}{Peek Ahead:}} A graph can have a tangent line at an endpoint on a graph.  However, the derivative doesn't exist there since there is only one side.  In Calculus, we will talk about a one-sided derivative for these cases. 
+\textbf{\textcolor{red!70!black}{Peek Ahead:}} A graph can have a tangent line at an endpoint on a graph.  However, the derivative doesn't exist there since there is only one side.  In Calculus, we will talk about a one-sided derivative for these cases. 
 
 \end{template}
 
@@ -791,7 +843,7 @@ Extreme values can happen at the endpoints of domain intervals. If the endpoint 
 We have other places where an extreme value can occur. 
 
 
-\textbf{\textcolor{red!70!darkgray}{$\blacktriangleright$}} Vertical Tangent Lines 
+\textbf{\textcolor{red!70!black}{$\blacktriangleright$}} Vertical Tangent Lines 
 
 An extreme value can occur at domain numbers that correspond to points where a tangent line is vertical (and so has no slope - no derivative).  These would correspond to cusps in the graph. 
 
@@ -836,7 +888,7 @@ This graph has a tangent line at $(3, -3)$.  It is a vertical line and vertical 
 
 
 
-\textbf{\textcolor{red!70!darkgray}{$\blacktriangleright$}} Corners 
+\textbf{\textcolor{red!70!black}{$\blacktriangleright$}} Corners 
 
 An extreme value can occur at a domain number that corresponds to a point where no tangent line exists.  These would correspond to corners in the graph. 
 
@@ -891,7 +943,7 @@ We can sum up this ideas as follow:
 \begin{center}
 
 
-\textbf{\textcolor{red!70!darkgray}{Candidates for locations of extrema values are critical numbers, which are domain numbers where the derivative is $0$ or Does Not Exist.}}
+\textbf{\textcolor{red!70!black}{Candidates for locations of extrema values are critical numbers, which are domain numbers where the derivative is $0$ or Does Not Exist.}}
 
 
 \end{center}
