@@ -261,32 +261,11 @@ Graph of $y = G(x)$.
  
  
  
-In this example, the domain consists of two intervals, with space between them. One endpoint is include and the other is not.  The space makes all the difference.  
+For the function $G(x)$ above, the domain consists of two intervals, with space between them. One endpoint is include and the other is not.  The space makes all the difference.  
 
 
 
 We base many of our expectations on space.  Where is there empty space?  Where is space filled in? 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -307,20 +286,98 @@ Our expectations from the patterns we see are disrupted when close domain number
 
 \end{idea}
 
-This time there isn't a different value than we expected.  Instead, there is no value where we expected one. How do we compare function values to no function value? 
+For the function $G(x)$, there isn't a different value than we expected at the interval endpoints.  
+
+For the left interval, $G(-4) = 3$, which is what we expected from the surrounding function values.
+
+For the right interval, there is no functin value at the left endpoint.
+
+Instead, there is no value where we expected one. How do we compare function values to no function value? 
 
 We don't.
 
 Again, we compare function values to function values. 
 
 
+
+
+
+
+
+
+
+
+
+
+
+\begin{image}
+\begin{tikzpicture}
+
+  \begin{axis}[name=invexp,
+            domain=-10:10, ymax=10, xmax=10, ymin=-10, xmin=-10,
+            axis lines =center, xlabel={$x$}, ylabel={$y=H(x)$}, grid = major,
+            ytick={-10,-8,-6,-4,-2,2,4,6,8,10},
+            xtick={-10,-8,-6,-4,-2,2,4,6,8,10},
+            ticklabel style={font=\scriptsize},
+            every axis y label/.style={at=(current axis.above origin),anchor=south},
+            every axis x label/.style={at=(current axis.right of origin),anchor=west},
+            axis on top
+          ]
+           
+            \addplot [line width=2, penColor, smooth,samples=100,domain=(-9:-4),<-] {x+7};
+            \addplot [line width=2, penColor, smooth,samples=100,domain=(2:7),->] {-x+3};
+ 
+            \addplot[color=penColor,fill=penColor,only marks,mark=*] coordinates{(-4,3)};
+            \addplot[color=penColor,fill=white,only marks,mark=*] coordinates{(2,1)};
+
+  \end{axis}
+  \begin{axis}[at={(invexp.outer east)},anchor=outer west,
+            domain=-10:10, ymax=10, xmax=10, ymin=-10, xmin=-10,
+            axis lines =center, xlabel={$t$}, ylabel={$y=M(t)$}, grid = major,
+            ytick={-10,-8,-6,-4,-2,2,4,6,8,10},
+            xtick={-10,-8,-6,-4,-2,2,4,6,8,10},
+            ticklabel style={font=\scriptsize},
+            every axis y label/.style={at=(current axis.above origin),anchor=south},
+            every axis x label/.style={at=(current axis.right of origin),anchor=west},
+            axis on top
+          ]
+           
+            \addplot [line width=2, penColor, smooth,samples=100,domain=(-9:-4),<-] {x+7};
+            \addplot [line width=2, penColor, smooth,samples=100,domain=(2:7),->] {-x+3};
+ 
+            \addplot[color=penColor,fill=penColor,only marks,mark=*] coordinates{(-4,3)};
+            \addplot[color=penColor,fill=white,only marks,mark=*] coordinates{(-4,5)};
+            \addplot[color=penColor,fill=white,only marks,mark=*] coordinates{(2,1)};
+
+    \end{axis}
+
+\end{tikzpicture}
+\end{image}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 \begin{quote}
- \textbf{\textcolor{blue!55!black}{For domain numbers really really really close to $2$, the function values of $K$ for those domain numbers are not ALWAYS close to each other.}} 
+ \textbf{\textcolor{blue!55!black}{For domain numbers really really really close to $-4$, the function values of $H$ for those domain numbers are not ALWAYS close to each other.}} 
 \end{quote}
 
 
 \begin{quote}
- \textbf{\textcolor{blue!55!black}{For domain numbers really really really close to $2$, the function values of $K$ for those domain numbers are close to each other, however, there is a missing value.}} 
+ \textbf{\textcolor{blue!55!black}{For domain numbers really really really close to $2$, the function values of $M$ for those domain numbers are close to each other, however, there is a missing value.}} 
 \end{quote}
 
 

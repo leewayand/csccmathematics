@@ -57,21 +57,21 @@ An \textbf{interval} of real numbers, or on the real line, is a whole connected 
 \begin{itemize}
 \item A \textbf{finite open interval} contains all of the real numbers between two distinct real numbers, but excludes the two distinct numbers themselves.
 
-We symbolize finite open intervals like $(a, b)$. 
+We symbolize finite open intervals like $(A, B)$. 
 
-$(a,b)$ includes all real numbers strictly between $a$ and $b$. \\ 
-$(a,b)$ includes all real numbers that are simultaneously greater than $a$ and also less than $b$.  \\
-$(a,b)$ includes all real numbers, $r$, such that $a < r < b$.
+$(A,B)$ includes all real numbers strictly between $A$ and $B$. \\ 
+$(A,B)$ includes all real numbers that are simultaneously greater than $A$ and also less than $B$.  \\
+$(A,B)$ includes all real numbers, $r$, such that $A < r < B$.
 
 
 
 \item An \textbf{infinite open interval} contains either (1) all of the real numbers less than some specific real number, or (2) all of the real numbers greater than some specific real number. 
 
-We symbolize infinite open intervals like $(-\infty, b)$ or $(a, \infty)$. 
+We symbolize infinite open intervals like $(-\infty, B)$ or $(A, \infty)$. 
 
-$(-\infty, b) = \{ \, r \in \mathbb{R} \, | \,  r < b   \,  \}$
+$(-\infty, B) = \{ \, r \in \mathbb{R} \, | \,  r < B   \,  \}$
 
-$(a, \infty) = \{ \, r \in \mathbb{R} \, | \,  a < r   \,  \}$
+$(A, \infty) = \{ \, r \in \mathbb{R} \, | \,  A < r   \,  \}$
 
 \end{itemize}
 
@@ -93,20 +93,20 @@ $(a, \infty) = \{ \, r \in \mathbb{R} \, | \,  a < r   \,  \}$
 \begin{itemize}
 \item A \textbf{finite closed interval} contains all of the real numbers between two distinct real numbers, including the two distinct numbers themselves.
 
-We symbolize finite closed intervals like $[a, b]$. \\
-$[a,b]$ includes all real numbers that are simultaneously greater than or equal $a$ and also less than or equal $b$.  \\
-$[a,b]$ includes all real numbers, $r$, such that $a \leq r \leq b$.
+We symbolize finite closed intervals like $[A, B]$. \\
+$[A,B]$ includes all real numbers that are simultaneously greater than or equal $A$ and also less than or equal $B$.  \\
+$[A,B]$ includes all real numbers, $r$, such that $A \leq r \leq B$.
 
 
 
 \item An \textbf{infinite closed interval} contains either (1) all of the real numbers less than or equal to some specific real number, or (2) all of the real numbers greater than or equal to some specific real number.
 
-We symbolize infinite closed intervals like $(-\infty, b]$ or $[a, \infty)$.
+We symbolize infinite closed intervals like $(-\infty, B]$ or $[A, \infty)$.
 
 
-$(-\infty, b] = \{ \, r \in \mathbb{R} \, | \,  r \leq b  \,   \}$
+$(-\infty, B] = \{ \, r \in \mathbb{R} \, | \,  r \leq B  \,   \}$
 
-$[a, \infty) = \{ \, r \in \mathbb{R} \, | \,  a \leq r   \,  \}$
+$[A, \infty) = \{ \, r \in \mathbb{R} \, | \,  A \leq r   \,  \}$
 
 \end{itemize}
 
@@ -129,32 +129,33 @@ $\blacktriangleright$  Open intervals always contain a real number, for instance
 
 
 
-\[  \frac{a+b}{2}  \in (a,b)    \]
+\[  \frac{A+B}{2}  \in (A,B)    \]
 
 
 
 So, open intervals are never empty. 
-\textbf{Technically:}  $(a,a)$ would represent the empty set, which is techically an open set. 
+
+\textbf{Technically:}  $(A,A)$ would represent the empty set, which is techically an open set, but not an open interval. 
 
 
 $\blacktriangleright$ Open intervals do not contain a greatest real number.
 
 $\blacktriangleright$ Open intervals do not contain a least real number.
 
-\textbf{Note:} $b$ is not a member of $(a,b)$, so it cannot be the greatest number in the interval.    $a$ is not a member of $(a,b)$, so it cannot be the least number in the interval.   
+\textbf{Note:} $B$ is not a member of $(A,B)$, so it cannot be the greatest number in the interval.    $A$ is not a member of $(A,B)$, so it cannot be the least number in the interval.   
 
 
 \begin{explanation} \textbf{\textcolor{red!75!green}{No Greatest or Least Number}} 
 
-Suppose $(a,b)$ does contain a greatest number. Then the greatest number would be some number, $c \in (a,b)$.  Why can't that happen?  
+Suppose $(A,B)$ does contain a greatest number. Then the greatest number would be some number, $c \in (A,B)$.  Why can't that happen?  
 
 
-Suppose $c \in (a,b)$ is the greatest number in the interval $(a,b)$.  Then, consider the number  $\frac{c+b}{2}$.   
+Suppose $c \in (A,B)$ is the greatest number in the interval $(A,B)$.  Then, consider the number  $\frac{c+B}{2}$.   
 
-\[  \frac{c+b}{2} \in (a,b)  \, \text{ and } \,  c < \frac{c+b}{2} \]  
+\[  \frac{C+B}{2} \in (A,B)  \, \text{ and } \,  C < \frac{c+B}{2} \]  
 
 
-If we have the greatest number in the interval, $c$, then we can find a greater number also in the interval. That is not logical. Therefore, $c$ cannot be the greatest number in the interval.  As a result, there is no greatest number in an open interval. 
+If we have the greatest number in the interval, $C$, then we can find a greater number also in the interval. That is not logical. Therefore, $C$ cannot be the greatest number in the interval.  As a result, there is no greatest number in an open interval. 
 
 
 \textbf{Note:} This is called a proof by contradiction.
@@ -169,7 +170,7 @@ If we have the greatest number in the interval, $c$, then we can find a greater 
 
 This type of argument is called a \textbf{proof by contradiction}.   
 
-You assume a fact is true, like $c \in (a,b)$ is the greatest number in the open interval.  
+You assume a fact is true, like $C \in (A,B)$ is the greatest number in the open interval.  
 
 Then you use logic to discover other facts that also must be true based on the truth of your assumed fact.  You do this until you discover something that must also be true, but you know it is not. 
 
@@ -223,22 +224,22 @@ There is always more real numbers filling in the space around any particular rea
 \begin{observation} 
 
 
-Let $(a,b)$ be an open interval.
+Let $(A,B)$ be an open interval.
 
-Let $c \in (a,b)$.
+Let $C \in (A,B)$.
 
-Then there is an open proper subinterval inside $(a,b)$ that also contains $c$.
+Then there is an open proper subinterval inside $(A,B)$ that also contains $C$.
 
 \textbf{\textcolor{red!75!green}{explanation}} 
 
 
-Consider $\frac{a+c}{2}$ and  $\frac{c+b}{2}$ 
+Consider $\frac{A+C}{2}$ and  $\frac{C+B}{2}$ 
 
-$a < \frac{a+c}{2} < c$ and  $c < \frac{c+b}{2}  < b$
+$A < \frac{A+C}{2} < C$ and  $C < \frac{C+B}{2}  < B$
 
 
 
-\[   c \in \left(\frac{a+c}{2} , \frac{c+b}{2} \right) \subset (a,b)              \]
+\[   C \in \left(\frac{A+C}{2} , \frac{C+B}{2} \right) \subset (A,B)              \]
 
 
 \end{observation}
@@ -260,7 +261,7 @@ Let $S$ be a set of real numbers.
 $S$ is an \textbf{open set} provided for each number in $S$ there exists an open interval containing the number and this open interval is totally inside the set $S$.
 
 \begin{center}
-For each $c \in S$, there exists $(a,b) \subset S$ such that $c \in (a,b)$
+For each $C \in S$, there exists $(A,B) \subset S$ such that $C \in (A,B)$
 \end{center}
 
 \end{definition}
@@ -278,12 +279,12 @@ We have several types of intervals of real numbers.
 
 
 \begin{itemize}
-\item Finite Open:   $(a, b)$
-\item Finite Closed: $[a, b]$
-\item Finite Half-Opened, Half-Closed:  $[a, b)$  or $(a,b]$ 
+\item Finite Open:   $(A, B)$
+\item Finite Closed: $[A, B]$
+\item Finite Half-Opened, Half-Closed:  $[A, B)$  or $(A,B]$ 
 
-\item Infinite Open: $(-\infty, b)$ or $(a, \infty)$
-\item Infinite Closed: $(-\infty, b]$ or $[a, \infty)$
+\item Infinite Open: $(-\infty, B)$ or $(A, \infty)$
+\item Infinite Closed: $(-\infty, B]$ or $[A, \infty)$
 
 \end{itemize}
 
@@ -316,29 +317,29 @@ We can use this arithmetic to connect open and closed sets.
 
 $\blacktriangleright$ The complement of a finite open interval is the union of two closed infinite intervals.
 
-\[    (a,b)^{c}  = (-\infty, a] \cup [b, \infty)          \]
+\[    (A,B)^{c}  = (-\infty, A] \cup [B, \infty)          \]
 
 
 
 $\blacktriangleright$ The complement of an infinite open interval is an infinite closed interval.
 
-\[     (-\infty, a)^{c} = [a, \infty)          \]
+\[     (-\infty, A)^{c} = [A, \infty)          \]
 
-\[     (a, \infty)^{c} = (-\infty, a]          \]
+\[     (A, \infty)^{c} = (-\infty, A]          \]
 
 
 
 $\blacktriangleright$ The complement of a finite closed interval is the union of two open intervals.
 
-\[    [a,b]^{c}  = (-\infty, a) \cup (b, \infty)          \]
+\[    [A,B]^{c}  = (-\infty, A) \cup (B, \infty)          \]
 
 
 
 $\blacktriangleright$ The complement of an infinite closed interval is an infinite open interval.
 
-\[     (-\infty, a]^{c} = (a, \infty)          \]
+\[     (-\infty, A]^{c} = (A, \infty)          \]
 
-\[     [a, \infty)^{c} = (-\infty, a)          \]
+\[     [A, \infty)^{c} = (-\infty, A)          \]
 
 
 
@@ -437,10 +438,10 @@ An interval is \textbf{nested} inside another interval if it is completely conta
 
 \textbf{Nested Closed Intervals}
 
-If $a \leq b < c \leq d$, then $[b,c]$ is \textbf{\textcolor{purple!85!blue}{nested}} inside $[a,d]$.   
+If $A \leq B < C \leq d$, then $[B,C]$ is \textbf{\textcolor{purple!85!blue}{nested}} inside $[a,d]$.   
 
 \begin{itemize}
-\item $[b,c]$ is a subset of $[a,d]$, i.e. $[b,c] \subseteq [a,d]$.
+\item $[B,C]$ is a subset of $[a,d]$, i.e. $[B,C] \subseteq [A,D]$.
 \end{itemize}
 
 
