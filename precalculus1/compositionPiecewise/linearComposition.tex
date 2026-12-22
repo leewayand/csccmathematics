@@ -18,7 +18,7 @@ The \textbf{\textcolor{purple!85!blue}{composition of two functions}}, $F$ and $
 \begin{idea} \textbf{\textcolor{blue!55!black}{Composition}} 
 
 
-Given the doamin number, $a$, in the domain of $G$, such that $G(a)$ is in the domain of $F$, $(F \circ G)(a)$ is defined to be  $F(G(a))$.
+Given the domain number, $A$, in the domain of $G$, such that $G(a)$ is in the domain of $F$, $(F \circ G)(A)$ is defined to be  $F(G(A))$.
 
 
 If $Dom_G$ and $Dom_F$ represent the domains of $G$ and $F$ respectively, the induced or implied domain of $F \circ G$ is 
@@ -252,19 +252,11 @@ Let's restrict the domains of our linear functions.
 
 
 
-
-
-
-
-
-\[  T(v) = -v+3  \, \text{ with domain } \,  [1,7)   \]
-
-
-
-
+$ T(v) = -v+3  \, \text{ with domain } \,  [1,7)   $
 
 
 Graph of $y = T(v)$.
+
 \begin{image}
 \begin{tikzpicture}
   \begin{axis}[
@@ -294,17 +286,17 @@ Graph of $y = T(v)$.
 
 
 
-\[      g(x) = \frac{7}{4}x-8 \, \text{ with domain } \, (2,8)   \]
+$     g(x) = \frac{7}{4}x-8 \, \text{ with domain } \, (2,8)   $
 
 
-	
+Graph of $z = g(x)$.	
 
 
 \begin{image}
 \begin{tikzpicture}
   \begin{axis}[
             domain=-10:10, ymax=10, xmax=10, ymin=-10, xmin=-10,
-            axis lines =center, xlabel=$x$, ylabel={$y=g(x)$}, grid = major,
+            axis lines =center, xlabel=$x$, ylabel={$z=g(x)$}, grid = major,
             ytick={-10,-8,-6,-4,-2,2,4,6,8,10},
           	xtick={-10,-8,-6,-4,-2,2,4,6,8,10},
           	yticklabels={$-10$,$-8$,$-6$,$-4$,$-2$,$2$,$4$,$6$,$8$,$10$}, xticklabels={$-10$,$-8$,$-6$,$-4$,$-2$,$2$,$4$,$6$,$8$,$10$},
@@ -403,7 +395,7 @@ What part of the range of $g$ can we use?
 
 
 
-Since $g$ is an increasing linear function, the range of $g$ is the interval $\left( -\frac{9}{2}, 6 \right)$.
+Since $g$ is a linear function, we can use the endpoints of the interval to get the range. The range of $g$ is the interval $\left( -\frac{9}{2}, 6 \right)$.
 
 The domain of $T$ is $[1,7)$.
 
@@ -468,7 +460,7 @@ The full range of $g$ does not fit inside the domain of $T$.
 
 It looks like the interval $\left( -\frac{9}{2}, 1 \right)$ is in the range of $g$, but not in the domain in of $T$.
 
-We need to remove the number from the domain of $g$ whose function values are inside $\left( -\frac{9}{2}, 1 \right)$.
+We need to remove the numbers from the domain of $g$ whose function values are inside $\left( -\frac{9}{2}, 1 \right)$.
 
 
 
@@ -492,7 +484,7 @@ This whole range of $g$ cannot be used as domain values of $T$.  That means we c
 It looks like we can use the interval $\left[ \answer{1}, \answer{6} \right)$ from the range of $g$.   
 
 
-Therefore we need to restrict the domain of $g$, so that the range is just $[1, 6)$. We need to find the \textbf{preimages} of $6$ and $1$ in the domain of $g$.
+Therefore, we need to restrict the domain of $g$ so that the range is just $[1, 6)$. We need to find the \textbf{preimages} of $6$ and $1$ in the domain of $g$.
 
 
 
@@ -616,12 +608,12 @@ It's range is $\left( \answer{-3}, \answer{2} \right]$.
 
 
 
-Graph of $y = T(g(c))$.
+Graph of $w = T(g(c))$.
 \begin{image}
 \begin{tikzpicture}
   \begin{axis}[
             domain=-10:10, ymax=10, xmax=10, ymin=-10, xmin=-10,
-            axis lines =center, xlabel=$c$, ylabel={$y=T(g(c))$}, grid = major,
+            axis lines =center, xlabel=$c$, ylabel={$w=T(g(c))$}, grid = major,
             ytick={-10,-8,-6,-4,-2,2,4,6,8,10},
             xtick={-10,-8,-6,-4,-2,2,4,6,8,10},
             ticklabel style={font=\scriptsize},
