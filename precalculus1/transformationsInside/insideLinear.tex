@@ -25,9 +25,9 @@ We have already seen a couple of versions of composition.
 
 $\blacktriangleright$ \textbf{\textcolor{purple!85!blue}{Pointwise}} composition was seen via individual numbers: 
 
-\[ (F \circ G)(a) = F(G(a)) \]
+\[ (F \circ G)(A) = F(G(A)) \]
 
-The number, $a$, in the domain of $G$ was connected to its range partner, $G(a)$.  $G$ was evaluated at $a$ and the function value, $G(a)$, was then viewed as a member of the domain of $F$.  As a member of the domain of $F$, $F$ can be evaluated at $G(a)$ to get $F(G(a))$. 
+The number, $A$, in the domain of $G$ was connected to its range partner, $G(A)$.  $G$ was evaluated at $A$ and the function value, $G(A)$, was then viewed as a member of the domain of $F$.  As a member of the domain of $F$, $F$ can be evaluated at $G(A)$ to get $F(G(A))$. 
 
 
 
@@ -62,9 +62,9 @@ We would like to extend this idea of a function operation beyond linear function
 
 Given two functions, $Outside$ and $Inside$, the composition, $Outside \circ Inside$ is defined by
 
-\[      (Outside \circ Inside)(a) = Outside(Inside(a))        \]
+\[      (Outside \circ Inside)(A) = Outside(Inside(A))        \]
 
-For $ a \in \{  x \in Dom_{Inside} \, | \,    Inside(x) \in Dom_{Outside}  \}$
+For $ A \in \{  x \in Dom_{Inside} \, | \,    Inside(x) \in Dom_{Outside}  \}$
 
 \end{idea}
 
@@ -107,7 +107,7 @@ In this section, our inside function will always be a linear function.
 \[      (Outside \circ L)(a) = Outside(L(a))        \]
 
 
-where $L(x) = a \, x + b$, with $a$ and $b$ real numbers and $a \ne 0$.
+where $L(x) = A \, x + B$, with $A$ and $B$ real numbers and $A \ne 0$.
 
 
 
@@ -150,13 +150,13 @@ Let's consider a quadratic function: $Q(h) = (h+1)(h-4)$
 \end{image}
 
 
-We can consider $Q(h)$ as a composition.  The outside function is $Q(h) = (h+1)(h-4)$ and the inside function is the Identity function: $I(h)=h$.  
+We can consider $Q(h)$ as a composition.  The outside function is $Q(h) = (h+1)(h-4)$ and the inside function is the Identity function: $Id(h)=h$.  
 
 The particular inside function doesn't do much.  It pairs every real number with itself.  Then this is handed to $H$. Not much of a composition, but it will help us illustrate some ideas.
 
 
 
-The natural domain of $I(h)=h$ is \textbf{$\mathbb{R}$}.  We can think of moving along the real line left to right from $-\infty$ to $\infty$.  Each real number we run across is put into $I(h)$, which just gives it right back.  Thus, the range of $I(h)$ also runs along the real line left to right from $-\infty$ to $\infty$ at the exact same speed as the domain.  The range of $I(h)$ then becomes the domain for the outside function, $Q(h)$. 
+The natural domain of $Id(h)=h$ is \textbf{$\mathbb{R}$}.  We can think of moving along the real line left to right from $-\infty$ to $\infty$.  Each real number we run across is put into $Id(h)$, which just gives it right back.  Thus, the range of $Id(h)$ also runs along the real line left to right from $-\infty$ to $\infty$ at the exact same speed as the domain.  The range of $Id(h)$ then becomes the domain for the outside function, $Q(h)$. 
 
 
 

@@ -149,7 +149,7 @@ This path in the range of $In(t)$ becomes the path in the domain of $Out(x)$.
 \begin{image}
 \begin{tikzpicture}
     \begin{axis}[name = sinax, domain=-10:10, ymax=10, xmax=10, ymin=-10, xmin=-10, width=3in, height=3in,
-                  axis lines =center, xlabel=$x$, ylabel={$y=In(x)$}, grid = major,
+                  axis lines =center, xlabel=$t$, ylabel={$y=In(t)$}, grid = major,
                   ytick={-10,-8,-6,-4,-2,2,4,6,8,10},
                   xtick={-10,-8,-6,-4,-2,2,4,6,8,10},
                   yticklabels={$-10$,$-8$,$-6$,$-4$,$-2$,$2$,$4$,$6$,$8$,$10$}, 
@@ -167,7 +167,7 @@ This path in the range of $In(t)$ becomes the path in the domain of $Out(x)$.
     \end{axis}
     \begin{axis}[at={(sinax.outer east)},anchor=outer west, domain=-10:10, ymax=10, xmax=10, ymin=-10, xmin=-10, 
                   width=3in, height=3in,
-                  axis lines =center, xlabel=$t$, ylabel={$z=Out(t)$}, grid = major,
+                  axis lines =center, xlabel=$x$, ylabel={$z=Out(x)$}, grid = major,
                   ytick={-10,-8,-6,-4,-2,2,4,6,8,10},
                   xtick={-10,-8,-6,-4,-2,2,4,6,8,10},
                   yticklabels={$-10$,$-8$,$-6$,$-4$,$-2$,$2$,$4$,$6$,$8$,$10$}, 
@@ -238,7 +238,7 @@ We have the input to $Out$ moving from $-\infty$ up to $5$ and then back down to
 \begin{tikzpicture}
   \begin{axis}[
             domain=-10:10, ymax=10, xmax=10, ymin=-10, xmin=-10,
-            axis lines =center, xlabel=$x$, ylabel=$y$, grid = major,
+            axis lines =center, xlabel=$D$, ylabel=$R$, grid = major,
             ytick={-10,-8,-6,-4,-2,2,4,6,8,10},
             xtick={-10,-8,-6,-4,-2,2,4,6,8,10},
             yticklabels={$-10$,$-8$,$-6$,$-4$,$-2$,$2$,$4$,$6$,$8$,$10$}, 
@@ -279,7 +279,7 @@ So, we really should view $(-\infty, 5]$  as  $(-\infty, 3] \cup [3,5]$ and high
 \begin{tikzpicture}
   \begin{axis}[
             domain=-10:10, ymax=10, xmax=10, ymin=-10, xmin=-10,
-            axis lines =center, xlabel=$x$, ylabel=$y$, grid = major,
+            axis lines =center, xlabel=$D$, ylabel=$R$, grid = major,
             ytick={-10,-8,-6,-4,-2,2,4,6,8,10},
             xtick={-10,-8,-6,-4,-2,2,4,6,8,10},
             yticklabels={$-10$,$-8$,$-6$,$-4$,$-2$,$2$,$4$,$6$,$8$,$10$}, 
@@ -350,7 +350,7 @@ Since we reverse our travelling direction inside the domain, we hit the corner t
 \begin{tikzpicture}
   \begin{axis}[
             domain=-10:10, ymax=10, xmax=10, ymin=-10, xmin=-10,
-            axis lines =center, xlabel=$m$, ylabel=$w$, grid = major,
+            axis lines =center, xlabel=$D$, ylabel=$R$, grid = major,
             ytick={-10,-8,-6,-4,-2,2,4,6,8,10},
             xtick={-10,-8,-6,-4,-2,2,4,6,8,10},
             yticklabels={$-10$,$-8$,$-6$,$-4$,$-2$,$2$,$4$,$6$,$8$,$10$}, 
@@ -650,7 +650,7 @@ Therefore, the input into $Out(x)$ keep going back and forth across the interval
 \begin{image}
 \begin{tikzpicture}
     \begin{axis}[name = sinax, domain=-10:10, ymax=10, xmax=10, ymin=-10, xmin=-10, width=3in, height=3in,
-                  axis lines =center, xlabel=$x$, ylabel={$y=In(x)$}, grid = major,
+                  axis lines =center, xlabel=$t$, ylabel={$y=In(t)$}, grid = major,
                   ytick={-10,-8,-6,-4,-2,2,4,6,8,10},
                   xtick={-10,-8,-6,-4,-2,2,4,6,8,10},
                   yticklabels={$-10$,$-8$,$-6$,$-4$,$-2$,$2$,$4$,$6$,$8$,$10$}, 
@@ -664,7 +664,7 @@ Therefore, the input into $Out(x)$ keep going back and forth across the interval
     \end{axis}
     \begin{axis}[at={(sinax.outer east)},anchor=outer west, domain=-10:10, ymax=10, xmax=10, ymin=-10, xmin=-10, 
                   width=3in, height=3in,
-                  axis lines =center, xlabel=$t$, ylabel={$z=Out(t)$}, grid = major,
+                  axis lines =center, xlabel=$x$, ylabel={$z=Out(x)$}, grid = major,
                   ytick={-10,-8,-6,-4,-2,2,4,6,8,10},
                   xtick={-10,-8,-6,-4,-2,2,4,6,8,10},
                   yticklabels={$-10$,$-8$,$-6$,$-4$,$-2$,$2$,$4$,$6$,$8$,$10$}, 
@@ -691,7 +691,7 @@ What part of the graph of $Out$ does this oscillation run across?
 \begin{tikzpicture}
   \begin{axis}[
             domain=-10:10, ymax=10, xmax=10, ymin=-10, xmin=-10,
-            axis lines =center, xlabel=$x$, ylabel=$y$, grid = major,
+            axis lines =center, xlabel=$x$, ylabel=$z$, grid = major,
             ytick={-10,-8,-6,-4,-2,2,4,6,8,10},
             xtick={-10,-8,-6,-4,-2,2,4,6,8,10},
             yticklabels={$-10$,$-8$,$-6$,$-4$,$-2$,$2$,$4$,$6$,$8$,$10$}, 
@@ -729,7 +729,7 @@ The only part of the graph of $Out$ that is used is on the interval $[0, 4]$.
 \begin{tikzpicture}
   \begin{axis}[
             domain=-10:10, ymax=10, xmax=10, ymin=-10, xmin=-10,
-            axis lines =center, xlabel=$x$, ylabel=$y$, grid = major,
+            axis lines =center, xlabel=$x$, ylabel=$z$, grid = major,
             ytick={-10,-8,-6,-4,-2,2,4,6,8,10},
             xtick={-10,-8,-6,-4,-2,2,4,6,8,10},
             yticklabels={$-10$,$-8$,$-6$,$-4$,$-2$,$2$,$4$,$6$,$8$,$10$}, 
@@ -764,7 +764,7 @@ Therefore, that part of the graph of $Out$ just keeps repeating back and forth.
 \begin{tikzpicture}
   \begin{axis}[
             domain=-10:10, ymax=10, xmax=10, ymin=-10, xmin=-10,
-            axis lines =center, xlabel=$x$, ylabel=$y$, grid = major,
+            axis lines =center, xlabel=$x$, ylabel=$z$, grid = major,
             ytick={-10,-8,-6,-4,-2,2,4,6,8,10},
             xtick={-10,-8,-6,-4,-2,2,4,6,8,10},
             yticklabels={$-10$,$-8$,$-6$,$-4$,$-2$,$2$,$4$,$6$,$8$,$10$}, 

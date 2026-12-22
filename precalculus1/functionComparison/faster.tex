@@ -1,0 +1,101 @@
+\documentclass{ximera}
+
+\input{../../preamble.tex}
+
+\title{Grows}
+
+\begin{document}
+
+\begin{abstract}
+much faster
+\end{abstract}
+\maketitle
+
+
+
+We need to find new language for ``grows faster'' when talking about end-behavior.
+
+
+
+
+Here are two functions:
+
+
+\[ f(x) = 3 \, x \]
+
+\[ g(x) = 50000000000000000000000000000 \, x \]
+
+
+Obviously $g$ grows much much much MUCH faster than $f$.
+
+
+However, the quotient $\frac{f(x)}{g(x)}$ does not approach $0$ as $x$ gets large.
+
+
+\[
+\lim\limits_{x\to \infty} \frac{f(x)}{g(x)} = \frac{3}{50000000000000000000000000000} \ne 0
+\]
+
+
+
+\begin{warning} \textbf{\textcolor{red!70!black}{Grows Faster}}
+
+``Grows faster'' doesn't mean anything for end-behavior.
+
+Nothing.
+
+
+\end{warning}
+
+
+
+We need language that tells us that 
+
+
+\[
+\lim\limits_{x\to \infty} \frac{f(x)}{g(x)} = 0
+\]
+
+Our language is \textbf{function dominance}.
+
+
+Function dominance doesn't mean ``grows faster''.
+
+Function dominance means one function sees another function as if it is $0$.  Not just small, but nothing.
+
+
+
+\begin{center}
+Function dominance is mathematical language for end-behavior.
+
+Grows faster is not.
+\end{center}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\begin{center}
+\textbf{\textcolor{green!50!black}{ooooo-=-=-=-ooOoo-=-=-=-ooooo}} \\
+
+more examples can be found by following this link\\ \link[More Examples of Dominance]{https://ximera.osu.edu/csccmathematics/precalculus1/precalculus1/functionComparison/examples/exampleList}
+
+\end{center}
+
+
+
+
+
+
+
+
+\end{document}
