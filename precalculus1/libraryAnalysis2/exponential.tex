@@ -12,11 +12,11 @@ attributes
 \maketitle
 
 
-Our core exponential functions look like $r^x$. Not every exponential function can be represented with such formulas.
+Our Core exponential functions look like $r^x$. Not every exponential function can be represented with such formulas.
 
 If we allow a leading coefficient, then we get a template that covers all the exponential functions. We can accomplish this through composition with linear functions.
 
-Once we are familiar with this core template, we can describe all exponential functions through composition with linear functions.
+Once we are familiar with this Core template, we can describe all exponential functions through composition with linear functions.
 
 
 
@@ -29,7 +29,7 @@ exp(x) =  r^x \, \text{ with } \,  \text{ and } \, 0 > r > 1
 \]
 
 
-The behavior of the core exponential functions is completely dictated by the size of the base.
+The behavior of the Core exponential functions is completely dictated by the size of the base.
 
 
 \begin{itemize}
@@ -475,7 +475,7 @@ Just Checking...This agrees with the graph.
 Instead of using numbers greater or less than $1$, we could always use a base greater than $1$ and just use negative exponents.  In that case, we might as well use $e$ as our base. 
 
 
-This gives us a basic basic exponential function: $e^x$ 
+This gives us a single exponential model function to memorize: $e^x$ 
 
 
 
@@ -604,7 +604,7 @@ Those are our basic exponential models.  Pick one as your own basic exponential 
 $exp(x) = e^x$ is very popular. 
 
 
-Then compare all other exponential functions to it.
+Then, compare all other exponential functions to it.
 
 
 
@@ -668,22 +668,33 @@ Here is the graph of $f(x) = -\left( 3 \right)^{-x + 1}$.
 
 
 
-This matches our template for an exponential function. 
+This matches our template for an exponential function, which we can view as a composition.
+
 
 
 \begin{itemize}
-  \item The leading coefficient is $-1$, which is negative. 
-  \item The leading coefficient of the exponent is $-1$, which is negative. 
+\item Let $E(t) = 3^t$, an increasing Core exponential function.
+\item Let $L_{in}(u) = -u+1 $, a decreasing linear function.
+\item Let $L_{out}(v) = -v $, a decreasing linear function.
 \end{itemize}
 
-Both leading coefficients have the same sign, so this exponential function is increasing. 
+
+
+\[  f(x) = -\left( 3 \right)^{-x + 1} = (L_{out} \circ E \circ L_{in})(x) \]
+
+The Chain Rule gives us
+
+
+\[ inc \circ dec \circ dec = inc  \]
+
+$f$ is an increasing function.
 
 
 
-The leading coefficient of the function is $-1$, which is negative. Therefore, the function only has negative values. 
 
+Since the leading coefficient is negative, $f$ is a negative increasing function.
 
-The exponent is $-x+1$.  This is negative in the positive tail of the domain. The function tends to $0$ in this direction. The function becomes unbounded in the other direction. Unbounded negatively. 
+The function tends to $0$ in positive-$x$ direction. The function becomes unbounded in the other direction. Unbounded negatively. 
 
 
 

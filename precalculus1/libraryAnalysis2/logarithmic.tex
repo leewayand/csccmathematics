@@ -17,17 +17,17 @@ inverse
 
 
 
-The expression $\log_a(b)$ was defined to be the number that you raise $a$ to, to get $b$.
+The expression $\log_A(B)$ was defined to be the number that you raise $A$ to, to get $B$.
 
-\[   a^{\log_a(b)} = b  \]
-
-
+\[   A^{\log_A(B)} = B  \]
 
 
-We made a core logarithmic function from this by fixing the base:  $L(x) = \log_r(x)$. 
 
 
-This function is the ``reverse'' of $r^x$.  Meaning that if $(A, B)$ is a pair in the $L(x) = \log_r(x)$ function, then $(B, A)$ is a pair in the $r^x$ function. Their domains and ranges are swapped. 
+We made a Core logarithmic function from this by fixing the base:  $L(x) = \log_r(x)$. 
+
+
+This function is the ``reverse'' of $r^x$.  Meaning that if $(D, R)$ is a pair in the $L(x) = \log_r(x)$ function, then $(R, D)$ is a pair in the $r^x$ function. Their domains and ranges are swapped. 
 
 
 
@@ -138,7 +138,7 @@ These templates can be viewed as a composition.
 \begin{itemize}
 \item Let $CL(t) = \log_r(t)$ be a core logarithmic function.
 \item Let $L_{in}(u) = B \, u + C$ be a linear function.
-\item Let $L_{out}(v) = A \, v$ be a linear function.
+\item Let $L_{out}(v) = A \, v + D$ be a linear function.
 \end{itemize}
 
 Then, our general logarithmic function can be expressed as a composition.
@@ -188,7 +188,7 @@ Here is the graph of $y = L(x) = -3 \log_2(5-x)+1$.
           
           \addplot [line width=1, gray, dashed,domain=(-9:9),<->] ({5},{x});
           
-          \addplot [line width=2, penColor, smooth,samples=200,domain=(-5:4.98),<->] {-3*ln((5-x)/ln(2)+1};
+          \addplot [line width=2, penColor, smooth,samples=300,domain=(-5:4.98),<->] {-3*ln((5-x)/ln(2)+1};
           
 
            
@@ -200,7 +200,9 @@ Here is the graph of $y = L(x) = -3 \log_2(5-x)+1$.
 
 
 
-Analysis:
+
+\textbf{\textcolor{red!75!green}{Analysis:}} 
+
 
 \textbf{Domain:} The inside must be positive. This tells us that the domain is $(-\infty, 5)$.
 
@@ -465,9 +467,9 @@ And, then three other alternative choices, if you prefer.
 \begin{summary}\textbf{\textcolor{red!70!yellow}{Logarithmic Analysis}}
 
 
-\textbf{Domain:} The domain of a logarithmic funciton is all real numebrs that make the inside function positive.
+\textbf{Domain:} The domain of a logarithmic function is all real numebrs that make the inside function positive.
 
-\textbf{Zeros:} Every logarithmic function has exatly one zero.
+\textbf{Zeros:} Every logarithmic function has exactly one zero.
 
 \textbf{Continuity:} All logarithmic functions are continuous.
 

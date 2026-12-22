@@ -12,17 +12,19 @@ percentage growth
 \maketitle
 
 
-We have core exponential functions: $r^x$.  The Elementary Functions include a more general form constructed from a special function property.
+We have Core exponential functions: $r^x$.  
 
-The defining characteristic of linear functions is that the pairs experience a constant growth rate. If you calculate the rate of change between any two pairs, $(a, f(a))$ and $(b, f(b))$, in the function, you get the same value, $m$.
+The Elementary Functions include a more general form constructed from a special function property.
 
-
-\[   \frac{f(b)-f(a)}{b-a} = m       \]
-
-This led to the equation or formula for linear functions:  \textbf{\textcolor{purple!85!blue}{$f(x) = m(x-a) + f(a)$}}  
+The defining characteristic of linear functions is that the pairs experience a constant growth rate. If you calculate the rate of change between any two pairs, $(a, F(a))$ and $(b, F(b))$, in the function, you get the same value, $m$.
 
 
-Said another way:  If you move a fixed amount anywhere in the domain, $\Delta x$, then the function always grows by a proportionally fixed amount, $f(x + \Delta x) - f(x) = m(\Delta x)$. This fixed growth rate is always the same multiple of the change in the domain. That multiple is the constant growth rate.
+\[   \frac{F(b)-F(a)}{b-a} = m       \]
+
+This led to the equation or formula for linear functions:  \textbf{\textcolor{purple!85!blue}{$F(x) = m(x-a) + F(a)$}}  
+
+
+Said another way:  If you move a fixed amount anywhere in the domain, $\Delta x$, then the function always grows by a proportionally fixed amount, $F(x + \Delta x) - F(x) = m(\Delta x)$. This fixed growth rate is always the same multiple of the change in the domain. That multiple is the constant growth rate.
 
 
 $\blacktriangleright$ Exponential functions are similar, but it is their \textbf{percentage} growth rate that is constant.   
@@ -60,97 +62,99 @@ The third graph shows the logarithm of the first graph, which turns out to be a 
 
 
 
-The growth of an exponential function, $g(t)$ over the interval $[a, b]$ is $g(b)-g(a)$. To get a percentage, we compare this back to the starting value, $g(a)$: 
+The growth of an exponential function, $G(t)$ over the interval $[a, b]$ is $G(b)-G(a)$. To get a percentage, we compare this back to the starting value, $G(a)$: 
 
-\[      \frac{g(b)-g(a)}{g(a)}    \]
+\[      \frac{G(b)-G(a)}{G(a)}    \]
 
 And, then to get the percentage growth rate we average over the interval
 
 
 
-\[      \frac{\frac{g(b)-g(a)}{g(a)}}{b-a}    \]
+\[      \frac{\frac{G(b)-G(a)}{G(a)}}{b-a}    \]
 
 
 
 For an exponential function, this is constant
 
 
-\[      \frac{\frac{g(b)-g(a)}{g(a)}}{b-a}  = r  \]
+\[      \frac{\frac{G(b)-G(a)}{G(a)}}{b-a}  = r  \]
 
 or
 
-\[      \frac{g(b)-g(a)}{g(a)(b-a)}  = r  \]
+\[      \frac{G(b)-G(a)}{G(a)(b-a)}  = r  \]
 
 
 
-Let's build such a function up from a given value of $g(0)$ and a percentage growth of $r$ for every change of $1$ in the domain. 
+Let's build such a function up from a given value of $G(0)$ and a percentage growth of $r$ for every change of $1$ in the domain. 
 
 
 \begin{procedure}
 Moving from $0$ to $1$ gives
 
-\[      \frac{\frac{g(1)-g(0)}{g(0)}}{1-0}  = r  \]
+\[      \frac{\frac{G(1)-G(0)}{G(0)}}{1-0}  = r  \]
 
 
-\[      g(1)-g(0) = r \, g(0)  \]
+\[      G(1)-G(0) = r \, G(0)  \]
 
 
-\[      g(1) = r \, g(0) + g(0)  \]
+\[      G(1) = r \, G(0) + G(0)  \]
 
-\[      g(1) =  g(0) (r + 1)  \]
+\[      G(1) =  G(0) (r + 1)  \]
 
 
 
 Moving from $1$ to $2$ gives
 
-\[      g(2) - g(1) =  g(1) r  \]
+\[      G(2) - G(1) =  G(1) r  \]
 
-\[      g(2) =  g(1) (r + 1)  \]
+\[      G(2) =  G(1) (r + 1)  \]
 
-\[      g(2) =  g(0) (r + 1) (r + 1)  \]
+\[      G(2) =  G(0) (r + 1) (r + 1)  \]
 
-\[      g(2) =  g(0) (r + 1)^2  \]
+\[      G(2) =  G(0) (r + 1)^2  \]
 
 
 
 
 Moving from $2$ to $3$ gives
 
-\[      g(3) =  g(0) (r + 1)^3  \]
+\[      G(3) =  G(0) (r + 1)^3  \]
 
 \end{procedure}
 
 
 
-Let's build such a function up from a given value of $g(0)$ and a percentage growth of $r$ for every change of $3$ in the domain. 
+Let's build such a function up from a given value of $G(0)$ and a percentage growth of $r$ for every change of $3$ in the domain. 
 
 
 
 \begin{procedure}
-Moving from $0$ to $3$ gives
+Moving from $0$ to $3$ (a change of $3$ in the domain) gives
 
-\[      \frac{\frac{g(1)-g(0)}{g(0)}}{3-0}  = r  \]
+\[      \frac{\frac{G(3)-G(0)}{G(0)}}{3-0}  = r  \]
 
-\[      g(1) =  g(0) (3r + 1)  \]
+\[      G(3) - G(0) =  G(0) \, 3r   \]
+
+\[      G(3)  =  G(0) 3r + G(0)  \]
+
+\[      G(3)  =  G(0) (3r + 1)  \]
+
+Moving from $3$ to $6$ (a change of $3$ in the domain) gives
+
+\[      G(6) - G(3) =  G(3) \, 3r  \]
+
+\[      G(6) =  G(3) (3r + 1)  \]
+
+\[      G(6) =  G(0) (3r + 1) (3r + 1)  \]
+
+\[      G(6) =  G(0) (3r + 1)^2  \]
 
 
 
-Moving from $3$ to $6$ gives
 
-\[      g(6) - g(3) =  g(3) \, 3r  \]
+Moving from $6$ to $9$ (a change of $3$ in the domain) gives
 
-\[      g(6) =  g(3) (3r + 1)  \]
-
-\[      g(6) =  g(0) (3r + 1) (3r + 1)  \]
-
-\[      g(2) =  g(0) (3r + 1)^2  \]
-
-
-
-
-Moving from $6$ to $9$ gives
-
-\[      g(9) =  g(0) (r + 1)^3  \]
+\[      G(9) =  G(0) (r + 1)^3  \]
 
 \end{procedure}
 
@@ -167,7 +171,7 @@ Moving from $6$ to $9$ gives
 In general, formulas for exponential functions look like
 
 
-\[      g(t) = g(0) \cdot a^t   \]
+\[      G(t) = G(0) \cdot a^t   \]
 
 
 
@@ -193,9 +197,9 @@ In general, formulas for exponential functions look like
 Exponential functions are those functions that exhibit a constant percentage rate of change.  Their formulas look like
 
 
-\[      f(x) = A \cdot r^x   \]
+\[      F(x) = A \cdot r^x   \]
 
-where $A$ is a nonzero real number, and $r$ is a positive real number.
+where $A$ is a nonzero real number, and $r$ is a positive real number (except $1$).
 
 
 \end{idea}
@@ -206,7 +210,7 @@ Said another way:  If you move a fixed amount in the domain, $\Delta x$, then th
 
 
 \[
-A \cdot r^{x + \Delta x} - A \cdot r^x = A \cdot r^x (r^{\Delta x} - 1) = f(x) (r^{\Delta x} - 1)
+A \cdot r^{x + \Delta x} - A \cdot r^x = A \cdot r^x (r^{\Delta x} - 1) = F(x) (r^{\Delta x} - 1)
 \]
 
 \begin{itemize}
@@ -334,9 +338,9 @@ Let $T(f) = 4 \cdot 3^f$.  Evaluate the following.
 Exponential functions are those functions that \textbf{\textcolor{purple!85!blue}{can}} be represented by formulas of the form
 
 
-\[      f(x) = A \cdot r^{B \, x + C}   \]
+\[      F(x) = A \cdot r^{B \, x + C}   \]
 
-where $A$, $B$, and $C$ are real numbers, $A$ is a nonzero real number, and $r$ is a positive real number.
+where $A$, $B$, and $C$ are real numbers, $A$ is a nonzero real number, and $r$ is a positive real number (not $1$).
 
 
 \end{definition}
@@ -351,20 +355,20 @@ This is the most general form of an exponential function.  It is equivalent to t
 
 
 \[
-f(x) = A \cdot r^{B \, x + C} 
+F(x) = A \cdot r^{B \, x + C} 
 \]
 
 \[
-f(x) = A \cdot r^{B \, x} \cdot  r^C 
+F(x) = A \cdot r^{B \, x} \cdot  r^C 
 \]
 
 \[
-f(x) = A \cdot (r^{B})^x \cdot  r^C 
+F(x) = A \cdot (r^{B})^x \cdot  r^C 
 \]
 
 
 \[
-f(x) = A \cdot r^C \cdot (r^{B})^x = a \cdot R^x
+F(x) = A \cdot r^C \cdot (r^{B})^x = a \cdot R^x
 \]
 
 
@@ -380,7 +384,7 @@ $r^{B}$ is the new base.
 
 
 
-Exponential functions can be thought of as compositions our our core exponential functions with linear functions.
+Exponential functions can be thought of as compositions our our Core exponential functions with linear functions.
 
 \begin{idea} \textbf{\textcolor{blue!55!black}{Exponential Functions}}
 
@@ -431,7 +435,7 @@ If we have the characteristics of this exponential function memorized, then we c
 \begin{idea} \textbf{\textcolor{blue!55!black}{Coefficients}}
 
 
-We have four general behaviors of exponential functions, which we will investigate in this course. By changing the sign of the leading coefficent or the leading coefficient in the linear exponent, you can get model of the four types.  
+From this one mental example, we can see four general behaviors of exponential functions, which we will investigate in this course. By changing the sign of the leading coefficent or the leading coefficient in the linear exponent, you can get model of the four types.  
 
 
 \begin{itemize}
@@ -489,11 +493,16 @@ Since $L$ is a decreasing function, every time we compose with it, the behavior 
 
 
 
-Exponential functions are those functions that \textbf{\textcolor{purple!85!blue}{CAN}} be described with a formula like 
+Exponential functions are those functions that \textbf{\textcolor{purple!85!blue}{CAN}} be described with a formula like one of these templates.
 
 \[
 A \cdot r^x
 \]
+or,
+\[
+A \cdot r^{B \, x + C}
+\]
+
 
 Using exponent rules, we can rewrite any exponential formula into this form.  Therefore, it is nice to memorize the characteristics of one of these basic forms and then compare all others back to it. 
 
@@ -503,7 +512,7 @@ Using exponent rules, we can rewrite any exponential formula into this form.  Th
 Even if $r<1$, the base can be rewritten as $r = (r^{-1})^{-1}$. The first $-1$ exponent stays with the $r$, to make $r^{-1}= \frac{1}{r} > 1$.  The second $-1$ moves up to the exponent and changes the sign of the exponent.
 
 
-\textbf{Example:}  
+\textbf{For Instance:}  
 
 \[
 \left( \frac{1}{3} \right) = \left( \left( \frac{1}{3} \right)^{-1} \right)^{-1} = ( 3 )^{-1}
@@ -516,7 +525,7 @@ Even if $r<1$, the base can be rewritten as $r = (r^{-1})^{-1}$. The first $-1$ 
 
 
 
-
+In this way, we can just memorize characteristics for bases greater than $1$ and change every formula into that form.
 
 
 
